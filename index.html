@@ -7,9 +7,9 @@
 <meta name="description" content="AstroKing resmi sitesi. Güncel duyurular, YouTube ve Instagram bağlantıları burada." />
 <meta name="theme-color" content="#05070F" />
 <link rel="manifest" href="manifest.json" />
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -342,7 +342,7 @@ button{ font-family: inherit; }
 
   <nav class="nav">
     <div class="nav-inner">
-      <a href="#home" class="brand"><img src="assets/icon-192.png" alt="AstroKing logosu" /> AstroKing</a>
+      <a href="#home" class="brand"><img src="icon-192.png" alt="AstroKing logosu" /> AstroKing</a>
       <div class="nav-links">
         <a href="#duyurular">Duyurular</a>
         <a href="#sosyal">Sosyal Medya</a>
@@ -358,7 +358,7 @@ button{ font-family: inherit; }
 
     <header class="hero" id="home">
       <div class="crown-mark-wrap">
-        <img class="crown-mark" src="assets/icon-512.png" alt="AstroKing" />
+        <img class="crown-mark" src="icon-512.png" alt="AstroKing" />
       </div>
       <h1>AstroKing</h1>
       <p class="tagline">Galaksinin tacı burada parlıyor. Güncel duyurular, yeni içerikler ve topluluk haberleri için doğru yerdesin.</p>
@@ -410,7 +410,7 @@ button{ font-family: inherit; }
     </section>
 
     <footer class="footer">
-      <a href="#home" class="footer-brand"><img src="assets/icon-192.png" alt="" /> AstroKing</a>
+      <a href="#home" class="footer-brand"><img src="icon-192.png" alt="" /> AstroKing</a>
       <p>Yıldızların arasında, tacın altında.</p>
       <div class="footer-links">
         <a href="https://www.youtube.com/@KingCraftMc-01" target="_blank" rel="noopener">YouTube</a>
@@ -425,18 +425,18 @@ button{ font-family: inherit; }
   <div class="view" id="viewAdmin">
     <div class="admin-shell">
       <div class="admin-card">
-        <img class="crown-mark" src="assets/icon-192.png" alt="AstroKing" />
+        <img class="crown-mark" src="icon-192.png" alt="AstroKing" />
         <h1>Admin Girişi</h1>
         <p class="sub">Duyuruları yönetmek için giriş yap.</p>
         <div class="admin-error" id="loginError"></div>
         <form id="loginForm" autocomplete="off">
           <div class="field">
             <label for="email">E-posta</label>
-            <input type="email" id="email" name="email" placeholder="admin@astroking.com" required />
+            <input type="email" id="email" name="email" placeholder="Admin User" required />
           </div>
           <div class="field">
             <label for="password">Şifre</label>
-            <input type="password" id="password" name="password" placeholder="••••••••" required />
+            <input type="password" id="password" name="password" placeholder="Admin Password" required />
           </div>
           <button type="button" class="btn btn-primary btn-full" id="loginSubmit">Giriş yap</button>
         </form>
@@ -450,7 +450,7 @@ button{ font-family: inherit; }
   <div class="view" id="viewDashboard">
     <div class="admin-dash">
       <div class="admin-topbar">
-        <a href="#home" class="brand"><img src="assets/icon-192.png" alt="" /> AstroKing Admin</a>
+        <a href="#home" class="brand"><img src="icon-192.png" alt="" /> AstroKing Admin</a>
         <div class="logout-link" id="logoutBtn">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
           Çıkış yap
@@ -526,12 +526,12 @@ import {
    sadece senin tarayıcında görünür, ziyaretçilerde görünmez.
 ============================================================ */
 const firebaseConfig = {
-  apiKey: "BURAYA_YAPISTIR",
-  authDomain: "BURAYA_YAPISTIR",
-  projectId: "BURAYA_YAPISTIR",
-  storageBucket: "BURAYA_YAPISTIR",
-  messagingSenderId: "BURAYA_YAPISTIR",
-  appId: "BURAYA_YAPISTIR"
+  apiKey: "AIzaSyDD1-avmO4LivUwWZ6x89o4Wy0pFwFKNKg",
+  authDomain: "astroking-40d5f.firebaseapp.com",
+  projectId: "stroking-40d5f",
+  storageBucket: "stroking-40d5f.firebasestorage.app",
+  messagingSenderId: "753872463497",
+  appId: "1:753872463497:web:9fc20f3ad6f7e9c65f0858"
 };
 
 let db = null, auth = null;
