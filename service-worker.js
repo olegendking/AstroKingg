@@ -1,13 +1,13 @@
 /* AstroKing service worker — basit önbellek-öncelikli (cache-first) strateji */
-const CACHE_NAME = 'astroking-cache-v2';
+const CACHE_NAME = 'astroking-cache-v3';
 const CORE_ASSETS = [
   'index.html',
   'manifest.json',
-  'icon-192.png',
-  'icon-512.png',
-  'favicon-32.png',
-  'favicon-16.png',
-  'apple-touch-icon.png'
+  'assets/icon-192.png',
+  'assets/icon-512.png',
+  'assets/favicon-32.png',
+  'assets/favicon-16.png',
+  'assets/apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (event) => {
