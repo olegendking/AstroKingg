@@ -3,11 +3,11 @@ const CACHE_NAME = 'astroking-cache-v3';
 const CORE_ASSETS = [
   'index.html',
   'manifest.json',
-  'assets/icon-192.png',
-  'assets/icon-512.png',
-  'assets/favicon-32.png',
-  'assets/favicon-16.png',
-  'assets/apple-touch-icon.png'
+  'icon-192.png',
+  'icon-512.png',
+  'favicon-32.png',
+  'favicon-16.png',
+  'apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (event) => {
